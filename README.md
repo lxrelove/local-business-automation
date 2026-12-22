@@ -6,6 +6,8 @@ Built for freelancers and small studios who approach local shops, restaurants, s
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-vanilla-f7df1e) ![Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen) ![Tests](https://img.shields.io/badge/tests-node%3Atest-blue) ![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
+![Local Business Automation demo](docs/demo-screenshot.svg)
+
 ## ✨ What it does
 
 - **Business profile form** — name, type, city, hours, contacts, services/menu with prices, short note.

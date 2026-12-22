@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" role="img" aria-label="Local Business Automation demo screenshot">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111827"/><stop offset="1" stop-color="#1e293b"/></linearGradient><linearGradient id="warm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff7ed"/><stop offset="1" stop-color="#ffedd5"/></linearGradient></defs>
+<rect width="1280" height="800" fill="url(#bg)"/>
+<rect x="40" y="36" width="1200" height="728" rx="24" fill="#0f172a" stroke="#334155"/>
+<circle cx="78" cy="72" r="9" fill="#f87171"/><circle cx="108" cy="72" r="9" fill="#fbbf24"/><circle cx="138" cy="72" r="9" fill="#34d399"/>
+<rect x="180" y="54" width="760" height="36" rx="18" fill="#1e293b"/><text x="205" y="78" font-family="Arial" font-size="17" fill="#cbd5e1">lxrelove.github.io/local-business-automation</text>
+<text x="76" y="145" font-family="Arial" font-weight="bold" font-size="36" fill="#f8fafc">🏪 Local Business Automation</text>
+<text x="76" y="180" font-family="Arial" font-size="19" fill="#94a3b8">Website preview + presence audit + outreach email, in one minute.</text>
+<!-- left -->
+<rect x="76" y="215" width="500" height="500" rx="18" fill="#1e293b" stroke="#334155"/>
+<text x="106" y="260" font-family="Arial" font-weight="bold" font-size="24" fill="#f8fafc">1 · Business profile</text>
+<g font-family="Arial" font-size="17" fill="#cbd5e1">
+<text x="106" y="305">Business name</text><rect x="106" y="320" width="440" height="48" rx="10" fill="#0f172a" stroke="#475569"/><text x="126" y="351" fill="#f8fafc">Osteria del Ponte</text>
+<text x="106" y="405">Type</text><rect x="106" y="420" width="205" height="48" rx="10" fill="#0f172a" stroke="#475569"/><text x="126" y="451" fill="#f8fafc">Restaurant</text>
+<text x="341" y="405">City</text><rect x="341" y="420" width="205" height="48" rx="10" fill="#0f172a" stroke="#475569"/><text x="361" y="451" fill="#f8fafc">Riverton</text>
+<text x="106" y="505">Services / menu</text><rect x="106" y="520" width="440" height="92" rx="10" fill="#0f172a" stroke="#475569"/>
+<text x="126" y="555" fill="#f8fafc">Handmade pasta — 14</text><text x="126" y="590" fill="#f8fafc">House tiramisu — 7</text>
+</g>
+<rect x="106" y="640" width="180" height="46" rx="12" fill="#f59e0b"/><text x="132" y="670" font-family="Arial" font-weight="bold" font-size="17" fill="#111827">💾 Save lead</text>
+<!-- right -->
+<rect x="606" y="215" width="598" height="500" rx="18" fill="#1e293b" stroke="#334155"/>
+<text x="636" y="260" font-family="Arial" font-weight="bold" font-size="24" fill="#f8fafc">3 · Audit</text>
+<text x="636" y="325" font-family="Arial" font-weight="bold" font-size="58" fill="#fbbf24">45</text><text x="720" y="325" font-family="Arial" font-size="22" fill="#cbd5e1">/100 · Weak</text>
+<rect x="636" y="345" width="538" height="14" rx="7" fill="#334155"/><rect x="636" y="345" width="242" height="14" rx="7" fill="#f59e0b"/>
+<g font-family="Arial" font-size="17"><text x="636" y="392" fill="#f87171">✕ Website</text><text x="830" y="392" fill="#34d399">✓ Menu online</text><text x="636" y="425" fill="#f87171">✕ Online booking</text><text x="830" y="425" fill="#34d399">✓ Real photos</text></g>
+<text x="636" y="480" font-family="Arial" font-weight="bold" font-size="24" fill="#f8fafc">4 · Website preview</text>
+<rect x="636" y="500" width="538" height="185" rx="16" fill="url(#warm)"/>
+<text x="905" y="560" text-anchor="middle" font-family="Georgia" font-weight="bold" font-size="34" fill="#7c2d12">Osteria del Ponte</text>
+<text x="905" y="595" text-anchor="middle" font-family="Georgia" font-size="18" fill="#9a3412">Family-run since 1998 · Riverton</text>
+<line x1="760" y1="620" x2="1050" y2="620" stroke="#fdba74"/>
+<g font-family="Georgia" font-size="18" fill="#431407"><text x="730" y="652">Handmade pasta</text><text x="1045" y="652">14</text><text x="730" y="680">House tiramisu</text><text x="1045" y="680">7</text></g>
+</svg>
