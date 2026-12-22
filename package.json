@@ -1,0 +1,8 @@
+{
+  "name": "local-business-automation",
+  "version": "1.0.0",
+  "description": "Generate website previews, online-presence audits and outreach email drafts for local businesses.",
+  "private": true,
+  "scripts": { "test": "node --test", "start": "python3 -m http.server 8000" },
+  "license": "MIT"
+}

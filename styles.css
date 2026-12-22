@@ -1,0 +1,30 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",Arial,sans-serif;background:#0f141b;color:#e8eef4}
+.topbar{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;padding:22px 28px;background:linear-gradient(120deg,#16202c,#1d2f24);border-bottom:1px solid #2a3a4a}
+.topbar h1{margin:0;font-size:26px}.topbar p{margin:6px 0 0;opacity:.82}
+.samples{display:flex;gap:8px;flex-wrap:wrap}
+button,.import{background:#2563eb;color:#fff;border:0;border-radius:999px;padding:9px 16px;font-weight:700;cursor:pointer;font-size:14px}
+button:hover,.import:hover{background:#1d4fd0}
+.samples button{background:#243447}.samples button:hover{background:#2f435c}
+.layout{display:grid;grid-template-columns:minmax(320px,460px) 1fr;gap:18px;padding:18px;max-width:1400px;margin:0 auto}
+@media(max-width:900px){.layout{grid-template-columns:1fr}}
+.panel{background:#16202c;border:1px solid #2a3a4a;border-radius:18px;padding:20px}
+.panel h2{margin:18px 0 12px;font-size:19px}.panel h2:first-child{margin-top:0}
+label{display:block;margin:12px 0;font-size:14px;font-weight:600}
+input,select,textarea{width:100%;margin-top:6px;padding:10px 12px;border-radius:10px;border:1px solid #33475e;background:#0f1720;color:#e8eef4;font:inherit}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+fieldset{border:1px solid #2a3a4a;border-radius:12px;margin:16px 0}
+.check{font-weight:500}.check input{width:auto;margin-right:8px}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0;align-items:center}
+.actions select{width:auto;margin:0}
+.leads{list-style:none;padding:0;margin:0}.leads li{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid #243447}
+.leads button{padding:5px 12px;font-size:13px}
+.score{font-size:20px}.score strong{font-size:44px;color:#7ee2a0}
+.bar{height:12px;background:#243447;border-radius:999px;overflow:hidden;margin:10px 0}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#e2574c,#f2c14e,#7ee2a0);transition:width .3s}
+.audit{list-style:none;padding:0}.audit li{padding:5px 0}.audit .ok{color:#7ee2a0}.audit .miss{color:#f0a35e}
+iframe{width:100%;height:560px;border:1px solid #33475e;border-radius:14px;background:#fff}
+.subject{font-weight:700}
+pre{white-space:pre-wrap;background:#0f1720;border:1px solid #2a3a4a;border-radius:12px;padding:16px;font:inherit;line-height:1.55}
+.hint{opacity:.75;font-size:13px}
+footer{text-align:center;padding:22px;opacity:.7;font-size:13px}

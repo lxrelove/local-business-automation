@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Local Business Automation — website previews & outreach drafts</title>
+<meta name="description" content="Generate a website preview, an online-presence audit and an outreach email draft for a local business. Runs fully in the browser.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div>
+    <h1>🏪 Local Business Automation</h1>
+    <p>Website preview + presence audit + outreach email, in one minute. No account, data stays in your browser.</p>
+  </div>
+  <div class="samples" id="samples" aria-label="Load a fictional sample"></div>
+</header>
+
+<main class="layout">
+  <form id="form" class="panel" autocomplete="off">
+    <h2>1 · Business profile</h2>
+    <label>Business name <input name="name" required placeholder="Osteria del Ponte"></label>
+    <div class="row">
+      <label>Type
+        <select name="type">
+          <option value="restaurant">Restaurant</option>
+          <option value="cafe">Café / Bakery</option>
+          <option value="salon">Salon / Beauty</option>
+          <option value="gym">Gym / Fitness</option>
+          <option value="shop">Local Shop</option>
+          <option value="services">Services / Trades</option>
+        </select>
+      </label>
+      <label>City <input name="city" placeholder="Riverton"></label>
+    </div>
+    <label>Opening hours <input name="hours" placeholder="Tue–Sun · 12:00–15:00, 19:00–23:00"></label>
+    <div class="row">
+      <label>Phone <input name="phone" placeholder="+00 000 000 000"></label>
+      <label>Email <input name="email" type="email" placeholder="hello@example.com"></label>
+    </div>
+    <label>Services / menu — one per line, price after a dash
+      <textarea name="services" rows="5" placeholder="Handmade pasta — 14&#10;House tiramisu — 7"></textarea>
+    </label>
+    <label>Short note <input name="notes" placeholder="Family-run since 1998. Terrace open in summer."></label>
+
+    <fieldset>
+      <legend>2 · Online presence today</legend>
+      <label class="check"><input type="checkbox" name="hasWebsite"> Has a website</label>
+      <label class="check"><input type="checkbox" name="hasMenu"> Menu / price list online</label>
+      <label class="check"><input type="checkbox" name="hasBooking"> Online booking / contact form</label>
+      <label class="check"><input type="checkbox" name="hasPhotos"> Real photos published</label>
+    </fieldset>
+
+    <div class="actions">
+      <button type="button" id="save">💾 Save lead</button>
+      <button type="button" id="exportJson">⬇ Export leads JSON</button>
+      <label class="import">⬆ Import JSON <input type="file" id="importJson" accept="application/json" hidden></label>
+    </div>
+    <h3>Saved leads</h3>
+    <ul id="leads" class="leads"></ul>
+  </form>
+
+  <section class="panel">
+    <h2>3 · Audit</h2>
+    <div class="score"><strong id="score">0</strong><span>/100 · <em id="grade">—</em></span></div>
+    <div class="bar"><i id="barFill"></i></div>
+    <ul id="auditList" class="audit"></ul>
+
+    <h2>4 · Website preview</h2>
+    <div class="actions">
+      <button type="button" id="downloadSite">⬇ Download website HTML</button>
+      <button type="button" id="openSite">↗ Open full preview</button>
+    </div>
+    <iframe id="preview" title="Generated website preview" sandbox=""></iframe>
+
+    <h2>5 · Outreach email draft</h2>
+    <div class="actions">
+      <select id="emailLang" aria-label="Email language">
+        <option value="en">English</option>
+        <option value="it">Italiano</option>
+      </select>
+      <button type="button" id="copyEmail">📋 Copy email</button>
+      <button type="button" id="downloadEmail">⬇ Download .txt</button>
+    </div>
+    <p class="subject" id="emailSubject"></p>
+    <pre id="emailBody"></pre>
+    <p class="hint">Draft only — review it, personalise it, and send it yourself. Nothing is sent automatically.</p>
+  </section>
+</main>
+
+<footer>Demo data is fictional. Built with plain JavaScript — see the README for how it works.</footer>
+<script src="src/generator.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
